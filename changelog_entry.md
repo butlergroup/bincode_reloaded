@@ -1,4 +1,4 @@
-## bincode_reloaded Version 3.1.37 (12-07-2026)
+## bincode_reloaded Version 3.1.38 (12-10-2026)
 
 #### New Features
 
